@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-21T02:30:55+00:00",
+  "generated_at": "2026-12-22T04:05:44+00:00",
   "ledger": {
     "ok": true,
-    "entries": 781,
-    "head": "dcbcec7165f53187322db1a3d122b41618cf4236a849b7b50e1b23eed64e82a4",
+    "entries": 784,
+    "head": "fd328ec6266df003ac10a7a7729d7f1438876dc7197a6041c7074f641a127357",
     "chain": [
       {
         "seq": 1,
@@ -7033,6 +7033,33 @@
         "payload_hash": "2ac0c90738343211389a43cb7bf6a90418ffd9c1857de8513f955c16c637955b",
         "prev_hash": "c90208f9eb1c6a778ff6127b74d5193dcc589a84c9034b39a622c175ade1d64a",
         "entry_hash": "dcbcec7165f53187322db1a3d122b41618cf4236a849b7b50e1b23eed64e82a4"
+      },
+      {
+        "seq": 782,
+        "as_of": "2026-12-22",
+        "asset_class": "crypto",
+        "n_scores": 18,
+        "payload_hash": "ccf2ac9decacc94434185de38b4f3aec3a187654ef9b036acc3ff9c8f3714511",
+        "prev_hash": "dcbcec7165f53187322db1a3d122b41618cf4236a849b7b50e1b23eed64e82a4",
+        "entry_hash": "666c458ea7d4608fb73a39ff60108400fb19bf3dcb714f35353affadd37fd42d"
+      },
+      {
+        "seq": 783,
+        "as_of": "2026-12-21",
+        "asset_class": "equity",
+        "n_scores": 18,
+        "payload_hash": "02920d1389684aeb960fe2edbb1a1032b5d30bc64395fd99945fc13306ba0516",
+        "prev_hash": "666c458ea7d4608fb73a39ff60108400fb19bf3dcb714f35353affadd37fd42d",
+        "entry_hash": "db425ac06fdcdea9e38c709822c630c329c9e045dd5bb0cd82f9084989ce339c"
+      },
+      {
+        "seq": 784,
+        "as_of": "2026-12-21",
+        "asset_class": "commodity",
+        "n_scores": 8,
+        "payload_hash": "e36ce04b916e69c6cc14c85974518bbb74fd1adbc61f255f0496e360785133ec",
+        "prev_hash": "db425ac06fdcdea9e38c709822c630c329c9e045dd5bb0cd82f9084989ce339c",
+        "entry_hash": "fd328ec6266df003ac10a7a7729d7f1438876dc7197a6041c7074f641a127357"
       }
     ]
   },
@@ -7040,19 +7067,19 @@
     "commodity": {
       "asset_class": "commodity",
       "horizon": 5,
-      "generated_at": "2026-12-21T02:30:59",
+      "generated_at": "2026-12-22T04:05:48",
       "as_of_first": "2025-01-22",
-      "as_of_last": "2026-12-20",
-      "n_dates": 226,
-      "n_calls": 1808,
+      "as_of_last": "2026-12-21",
+      "n_dates": 227,
+      "n_calls": 1816,
       "n_matured": 1632,
-      "n_pending": 176,
+      "n_pending": 184,
       "actionable_accuracy": 0.3519,
       "favored_mean_return": -0.0066,
       "avoid_mean_return": 0.03446,
-      "benchmark_mean_return": 0.00064,
-      "favored_minus_benchmark": -0.00724,
-      "abstention_rate": 0.9613,
+      "benchmark_mean_return": 0.0006,
+      "favored_minus_benchmark": -0.0072,
+      "abstention_rate": 0.9609,
       "by_call": [
         {
           "call": "FAVORED",
@@ -7081,7 +7108,7 @@
         {
           "call": "NO-EDGE",
           "n": 1438,
-          "mean_forward_return": 0.001,
+          "mean_forward_return": 0.00096,
           "win_rate": 0.4875
         }
       ],
@@ -7090,13 +7117,13 @@
           "confidence_bucket": "0.00-0.50",
           "n": 841,
           "hit_rate": 0.5351,
-          "mean_forward_return": 0.00222
+          "mean_forward_return": 0.00217
         },
         {
           "confidence_bucket": "0.50-0.55",
           "n": 602,
           "hit_rate": 0.4435,
-          "mean_forward_return": -0.00061
+          "mean_forward_return": -0.00065
         },
         {
           "confidence_bucket": "0.55-0.60",
@@ -7120,7 +7147,7 @@
       "detector": {
         "flagged_n": 5,
         "flagged_mean_forward_return": 0.01035,
-        "calm_mean_forward_return": 0.00061,
+        "calm_mean_forward_return": 0.00057,
         "flagged_crash_rate": 0.0,
         "calm_crash_rate": 0.008
       },
@@ -7132,8 +7159,8 @@
       },
       "ledger": {
         "ok": true,
-        "entries": 781,
-        "head": "dcbcec7165f53187322db1a3d122b41618cf4236a849b7b50e1b23eed64e82a4"
+        "entries": 784,
+        "head": "fd328ec6266df003ac10a7a7729d7f1438876dc7197a6041c7074f641a127357"
       },
       "equity_curve": [
         {
@@ -8162,100 +8189,95 @@
     "crypto": {
       "asset_class": "crypto",
       "horizon": 5,
-      "generated_at": "2026-12-21T02:31:28",
+      "generated_at": "2026-12-22T04:06:17",
       "as_of_first": "2025-06-30",
-      "as_of_last": "2026-12-21",
-      "n_dates": 258,
-      "n_calls": 4644,
+      "as_of_last": "2026-12-22",
+      "n_dates": 259,
+      "n_calls": 4662,
       "n_matured": 4050,
-      "n_pending": 594,
-      "actionable_accuracy": 0.6059,
-      "favored_mean_return": 0.01062,
-      "avoid_mean_return": -0.00785,
-      "benchmark_mean_return": -0.00063,
-      "favored_minus_benchmark": 0.01125,
-      "abstention_rate": 0.8157,
+      "n_pending": 612,
+      "actionable_accuracy": 0.6085,
+      "favored_mean_return": 0.01018,
+      "avoid_mean_return": -0.00786,
+      "benchmark_mean_return": -0.00041,
+      "favored_minus_benchmark": 0.01059,
+      "abstention_rate": 0.8153,
       "by_call": [
         {
           "call": "FAVORED",
           "n": 54,
-          "mean_forward_return": 0.01062,
+          "mean_forward_return": 0.01018,
           "win_rate": 0.6111
         },
         {
           "call": "NEUTRAL",
-          "n": 498,
-          "mean_forward_return": 0.00296,
-          "win_rate": 0.49
+          "n": 495,
+          "mean_forward_return": 0.00331,
+          "win_rate": 0.4909
         },
         {
           "call": "AVOID",
-          "n": 758,
-          "mean_forward_return": -0.00785,
-          "win_rate": 0.3945
+          "n": 766,
+          "mean_forward_return": -0.00786,
+          "win_rate": 0.3916
         },
         {
           "call": "NO-EDGE",
-          "n": 2740,
-          "mean_forward_return": 0.00049,
-          "win_rate": 0.4774
+          "n": 2735,
+          "mean_forward_return": 0.00079,
+          "win_rate": 0.4793
         }
       ],
       "by_confidence": [
         {
           "confidence_bucket": "0.00-0.50",
-          "n": 1516,
-          "hit_rate": 0.5119,
-          "mean_forward_return": -0.00012
+          "n": 1512,
+          "hit_rate": 0.5073,
+          "mean_forward_return": 0.00024
         },
         {
           "confidence_bucket": "0.50-0.55",
-          "n": 1224,
-          "hit_rate": 0.5727,
-          "mean_forward_return": 0.00125
+          "n": 1223,
+          "hit_rate": 0.5781,
+          "mean_forward_return": 0.00147
         },
         {
           "confidence_bucket": "0.55-0.60",
-          "n": 1095,
-          "hit_rate": 0.5936,
-          "mean_forward_return": -0.00625
+          "n": 1097,
+          "hit_rate": 0.598,
+          "mean_forward_return": -0.00647
         },
         {
           "confidence_bucket": "0.60-0.70",
           "n": 170,
-          "hit_rate": 0.5235,
-          "mean_forward_return": 0.01543
+          "hit_rate": 0.5294,
+          "mean_forward_return": 0.01659
         },
         {
           "confidence_bucket": "0.70-1.00",
-          "n": 45,
-          "hit_rate": 0.4667,
-          "mean_forward_return": 0.00708
+          "n": 48,
+          "hit_rate": 0.5417,
+          "mean_forward_return": 0.00933
         }
       ],
       "detector": {
         "flagged_n": 0,
         "flagged_mean_forward_return": null,
-        "calm_mean_forward_return": -0.00063,
+        "calm_mean_forward_return": -0.00041,
         "calm_crash_rate": 0.0264
       },
       "follow_favored": {
         "n_periods": 225,
-        "total_return": 0.3788,
-        "mean_period_return": 0.00174,
-        "sharpe_like": 1.037
+        "total_return": 0.4283,
+        "mean_period_return": 0.00191,
+        "sharpe_like": 1.116
       },
       "ledger": {
         "ok": true,
-        "entries": 781,
-        "head": "dcbcec7165f53187322db1a3d122b41618cf4236a849b7b50e1b23eed64e82a4"
+        "entries": 784,
+        "head": "fd328ec6266df003ac10a7a7729d7f1438876dc7197a6041c7074f641a127357"
       },
       "equity_curve": [
-        {
-          "as_of": "2025-11-17",
-          "equity": 1.0,
-          "period_return": 0.0
-        },
         {
           "as_of": "2025-11-22",
           "equity": 1.0,
@@ -8938,442 +8960,447 @@
         },
         {
           "as_of": "2026-09-20",
-          "equity": 0.92859,
-          "period_return": 0.0927
+          "equity": 0.92925,
+          "period_return": 0.09347
         },
         {
           "as_of": "2026-09-21",
-          "equity": 1.08758,
+          "equity": 1.08835,
           "period_return": 0.17121
         },
         {
           "as_of": "2026-09-22",
-          "equity": 1.23159,
+          "equity": 1.23246,
           "period_return": 0.13242
         },
         {
           "as_of": "2026-09-23",
-          "equity": 1.34981,
+          "equity": 1.35077,
           "period_return": 0.09599
         },
         {
           "as_of": "2026-09-24",
-          "equity": 1.25311,
+          "equity": 1.254,
           "period_return": -0.07164
         },
         {
           "as_of": "2026-09-25",
-          "equity": 1.25311,
+          "equity": 1.254,
           "period_return": 0.0
         },
         {
           "as_of": "2026-09-26",
-          "equity": 1.25311,
+          "equity": 1.254,
           "period_return": 0.0
         },
         {
           "as_of": "2026-09-27",
-          "equity": 1.25311,
+          "equity": 1.254,
           "period_return": 0.0
         },
         {
           "as_of": "2026-09-28",
-          "equity": 1.25311,
+          "equity": 1.254,
           "period_return": 0.0
         },
         {
           "as_of": "2026-09-29",
-          "equity": 1.29069,
-          "period_return": 0.02999
+          "equity": 1.27337,
+          "period_return": 0.01545
         },
         {
           "as_of": "2026-09-30",
-          "equity": 1.35339,
-          "period_return": 0.04858
+          "equity": 1.33967,
+          "period_return": 0.05207
         },
         {
           "as_of": "2026-10-01",
-          "equity": 1.42686,
-          "period_return": 0.05429
+          "equity": 1.4008,
+          "period_return": 0.04563
         },
         {
           "as_of": "2026-10-02",
-          "equity": 1.39989,
-          "period_return": -0.0189
+          "equity": 1.40811,
+          "period_return": 0.00522
         },
         {
           "as_of": "2026-10-03",
-          "equity": 1.31009,
-          "period_return": -0.06415
+          "equity": 1.34874,
+          "period_return": -0.04216
         },
         {
           "as_of": "2026-10-04",
-          "equity": 1.23645,
-          "period_return": -0.05621
+          "equity": 1.26209,
+          "period_return": -0.06424
         },
         {
           "as_of": "2026-10-05",
-          "equity": 1.19163,
-          "period_return": -0.03625
+          "equity": 1.18914,
+          "period_return": -0.05781
         },
         {
           "as_of": "2026-10-06",
-          "equity": 1.11382,
-          "period_return": -0.0653
+          "equity": 1.16613,
+          "period_return": -0.01935
         },
         {
           "as_of": "2026-10-07",
-          "equity": 1.0655,
-          "period_return": -0.04338
+          "equity": 1.0652,
+          "period_return": -0.08655
         },
         {
           "as_of": "2026-10-08",
-          "equity": 1.07648,
-          "period_return": 0.0103
+          "equity": 1.07502,
+          "period_return": 0.00922
         },
         {
           "as_of": "2026-10-09",
-          "equity": 0.99111,
-          "period_return": -0.0793
+          "equity": 0.99769,
+          "period_return": -0.07193
         },
         {
           "as_of": "2026-10-10",
-          "equity": 0.98046,
-          "period_return": -0.01075
+          "equity": 0.98278,
+          "period_return": -0.01494
         },
         {
           "as_of": "2026-10-11",
-          "equity": 1.00704,
-          "period_return": 0.02711
+          "equity": 0.98276,
+          "period_return": -2e-05
         },
         {
           "as_of": "2026-10-12",
-          "equity": 1.08498,
-          "period_return": 0.0774
+          "equity": 1.05054,
+          "period_return": 0.06896
         },
         {
           "as_of": "2026-10-13",
-          "equity": 1.11453,
-          "period_return": 0.02723
+          "equity": 1.10206,
+          "period_return": 0.04904
         },
         {
           "as_of": "2026-10-14",
-          "equity": 1.15878,
-          "period_return": 0.0397
+          "equity": 1.1546,
+          "period_return": 0.04768
         },
         {
           "as_of": "2026-10-15",
-          "equity": 1.18523,
-          "period_return": 0.02283
+          "equity": 1.24034,
+          "period_return": 0.07426
         },
         {
           "as_of": "2026-10-16",
-          "equity": 1.22841,
-          "period_return": 0.03643
+          "equity": 1.23251,
+          "period_return": -0.00631
         },
         {
           "as_of": "2026-10-17",
-          "equity": 1.36158,
-          "period_return": 0.10841
+          "equity": 1.36601,
+          "period_return": 0.10831
         },
         {
           "as_of": "2026-10-18",
-          "equity": 1.36158,
+          "equity": 1.36601,
           "period_return": 0.0
         },
         {
           "as_of": "2026-10-19",
-          "equity": 1.36158,
+          "equity": 1.36601,
           "period_return": 0.0
         },
         {
           "as_of": "2026-10-20",
-          "equity": 1.36158,
+          "equity": 1.36601,
           "period_return": 0.0
         },
         {
           "as_of": "2026-10-21",
-          "equity": 1.36158,
+          "equity": 1.36601,
           "period_return": 0.0
         },
         {
           "as_of": "2026-10-22",
-          "equity": 1.37879,
-          "period_return": 0.01264
+          "equity": 1.42828,
+          "period_return": 0.04558
         },
         {
           "as_of": "2026-10-23",
-          "equity": 1.37879,
+          "equity": 1.42828,
           "period_return": 0.0
         },
         {
           "as_of": "2026-10-24",
-          "equity": 1.37879,
+          "equity": 1.42828,
           "period_return": 0.0
         },
         {
           "as_of": "2026-10-25",
-          "equity": 1.37879,
+          "equity": 1.42828,
           "period_return": 0.0
         },
         {
           "as_of": "2026-10-26",
-          "equity": 1.37879,
+          "equity": 1.42828,
           "period_return": 0.0
         },
         {
           "as_of": "2026-10-27",
-          "equity": 1.37879,
+          "equity": 1.42828,
           "period_return": 0.0
         },
         {
           "as_of": "2026-10-28",
-          "equity": 1.37879,
+          "equity": 1.42828,
           "period_return": 0.0
         },
         {
           "as_of": "2026-10-29",
-          "equity": 1.37879,
+          "equity": 1.42828,
           "period_return": 0.0
         },
         {
           "as_of": "2026-10-30",
-          "equity": 1.37879,
+          "equity": 1.42828,
           "period_return": 0.0
         },
         {
           "as_of": "2026-10-31",
-          "equity": 1.37879,
+          "equity": 1.42828,
           "period_return": 0.0
         },
         {
           "as_of": "2026-11-01",
-          "equity": 1.37879,
+          "equity": 1.42828,
           "period_return": 0.0
         },
         {
           "as_of": "2026-11-02",
-          "equity": 1.37879,
+          "equity": 1.42828,
           "period_return": 0.0
         },
         {
           "as_of": "2026-11-03",
-          "equity": 1.37879,
+          "equity": 1.42828,
           "period_return": 0.0
         },
         {
           "as_of": "2026-11-04",
-          "equity": 1.37879,
+          "equity": 1.42828,
           "period_return": 0.0
         },
         {
           "as_of": "2026-11-05",
-          "equity": 1.37879,
+          "equity": 1.42828,
           "period_return": 0.0
         },
         {
           "as_of": "2026-11-06",
-          "equity": 1.37879,
+          "equity": 1.42828,
           "period_return": 0.0
         },
         {
           "as_of": "2026-11-07",
-          "equity": 1.37879,
+          "equity": 1.42828,
           "period_return": 0.0
         },
         {
           "as_of": "2026-11-08",
-          "equity": 1.37879,
+          "equity": 1.42828,
           "period_return": 0.0
         },
         {
           "as_of": "2026-11-09",
-          "equity": 1.37879,
+          "equity": 1.42828,
           "period_return": 0.0
         },
         {
           "as_of": "2026-11-10",
-          "equity": 1.37879,
+          "equity": 1.42828,
           "period_return": 0.0
         },
         {
           "as_of": "2026-11-11",
-          "equity": 1.37879,
+          "equity": 1.42828,
           "period_return": 0.0
         },
         {
           "as_of": "2026-11-12",
-          "equity": 1.37879,
+          "equity": 1.42828,
           "period_return": 0.0
         },
         {
           "as_of": "2026-11-13",
-          "equity": 1.37879,
+          "equity": 1.42828,
           "period_return": 0.0
         },
         {
           "as_of": "2026-11-14",
-          "equity": 1.37879,
+          "equity": 1.42828,
           "period_return": 0.0
         },
         {
           "as_of": "2026-11-15",
-          "equity": 1.37879,
+          "equity": 1.42828,
           "period_return": 0.0
         },
         {
           "as_of": "2026-11-16",
-          "equity": 1.37879,
+          "equity": 1.42828,
           "period_return": 0.0
         },
         {
           "as_of": "2026-11-17",
-          "equity": 1.37879,
+          "equity": 1.42828,
           "period_return": 0.0
         },
         {
           "as_of": "2026-11-18",
-          "equity": 1.37879,
+          "equity": 1.42828,
           "period_return": 0.0
         },
         {
           "as_of": "2026-11-19",
-          "equity": 1.37879,
+          "equity": 1.42828,
           "period_return": 0.0
         },
         {
           "as_of": "2026-11-20",
-          "equity": 1.37879,
+          "equity": 1.42828,
           "period_return": 0.0
         },
         {
           "as_of": "2026-11-21",
-          "equity": 1.37879,
+          "equity": 1.42828,
           "period_return": 0.0
         },
         {
           "as_of": "2026-11-22",
-          "equity": 1.37879,
+          "equity": 1.42828,
           "period_return": 0.0
         },
         {
           "as_of": "2026-11-23",
-          "equity": 1.37879,
+          "equity": 1.42828,
           "period_return": 0.0
         },
         {
           "as_of": "2026-11-24",
-          "equity": 1.37879,
+          "equity": 1.42828,
           "period_return": 0.0
         },
         {
           "as_of": "2026-11-25",
-          "equity": 1.37879,
+          "equity": 1.42828,
           "period_return": 0.0
         },
         {
           "as_of": "2026-11-26",
-          "equity": 1.37879,
+          "equity": 1.42828,
           "period_return": 0.0
         },
         {
           "as_of": "2026-11-27",
-          "equity": 1.37879,
+          "equity": 1.42828,
           "period_return": 0.0
         },
         {
           "as_of": "2026-11-28",
-          "equity": 1.37879,
+          "equity": 1.42828,
           "period_return": 0.0
         },
         {
           "as_of": "2026-11-29",
-          "equity": 1.37879,
+          "equity": 1.42828,
           "period_return": 0.0
         },
         {
           "as_of": "2026-11-30",
-          "equity": 1.37879,
+          "equity": 1.42828,
           "period_return": 0.0
         },
         {
           "as_of": "2026-12-01",
-          "equity": 1.37879,
+          "equity": 1.42828,
           "period_return": 0.0
         },
         {
           "as_of": "2026-12-02",
-          "equity": 1.37879,
+          "equity": 1.42828,
           "period_return": 0.0
         },
         {
           "as_of": "2026-12-03",
-          "equity": 1.37879,
+          "equity": 1.42828,
           "period_return": 0.0
         },
         {
           "as_of": "2026-12-04",
-          "equity": 1.37879,
+          "equity": 1.42828,
           "period_return": 0.0
         },
         {
           "as_of": "2026-12-05",
-          "equity": 1.37879,
+          "equity": 1.42828,
           "period_return": 0.0
         },
         {
           "as_of": "2026-12-06",
-          "equity": 1.37879,
+          "equity": 1.42828,
           "period_return": 0.0
         },
         {
           "as_of": "2026-12-07",
-          "equity": 1.37879,
+          "equity": 1.42828,
           "period_return": 0.0
         },
         {
           "as_of": "2026-12-08",
-          "equity": 1.37879,
+          "equity": 1.42828,
           "period_return": 0.0
         },
         {
           "as_of": "2026-12-09",
-          "equity": 1.37879,
+          "equity": 1.42828,
           "period_return": 0.0
         },
         {
           "as_of": "2026-12-10",
-          "equity": 1.37879,
+          "equity": 1.42828,
           "period_return": 0.0
         },
         {
           "as_of": "2026-12-11",
-          "equity": 1.37879,
+          "equity": 1.42828,
           "period_return": 0.0
         },
         {
           "as_of": "2026-12-12",
-          "equity": 1.37879,
+          "equity": 1.42828,
           "period_return": 0.0
         },
         {
           "as_of": "2026-12-13",
-          "equity": 1.37879,
+          "equity": 1.42828,
           "period_return": 0.0
         },
         {
           "as_of": "2026-12-14",
-          "equity": 1.37879,
+          "equity": 1.42828,
           "period_return": 0.0
         },
         {
           "as_of": "2026-12-15",
-          "equity": 1.37879,
+          "equity": 1.42828,
           "period_return": 0.0
         },
         {
           "as_of": "2026-12-16",
-          "equity": 1.37879,
+          "equity": 1.42828,
+          "period_return": 0.0
+        },
+        {
+          "as_of": "2026-12-17",
+          "equity": 1.42828,
           "period_return": 0.0
         }
       ],
@@ -9382,19 +9409,19 @@
     "equity": {
       "asset_class": "equity",
       "horizon": 5,
-      "generated_at": "2026-12-21T02:31:37",
+      "generated_at": "2026-12-22T04:06:27",
       "as_of_first": "2025-01-22",
-      "as_of_last": "2026-12-18",
-      "n_dates": 199,
-      "n_calls": 3582,
+      "as_of_last": "2026-12-21",
+      "n_dates": 200,
+      "n_calls": 3600,
       "n_matured": 3204,
-      "n_pending": 378,
+      "n_pending": 396,
       "actionable_accuracy": 0.3652,
       "favored_mean_return": -0.0065,
       "avoid_mean_return": 0.02408,
       "benchmark_mean_return": 0.0015,
       "favored_minus_benchmark": -0.008,
-      "abstention_rate": 0.9623,
+      "abstention_rate": 0.9625,
       "by_call": [
         {
           "call": "FAVORED",
@@ -9467,8 +9494,8 @@
       },
       "ledger": {
         "ok": true,
-        "entries": 781,
-        "head": "dcbcec7165f53187322db1a3d122b41618cf4236a849b7b50e1b23eed64e82a4"
+        "entries": 784,
+        "head": "fd328ec6266df003ac10a7a7729d7f1438876dc7197a6041c7074f641a127357"
       },
       "equity_curve": [
         {
